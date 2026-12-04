@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "br.com.mounfit.app",
+    "sha256_cert_fingerprints": ["7D:A0:42:95:A8:25:AB:00:BB:8D:77:DB:82:62:EB:CE:7F:49:32:ED:9F:84:0C:BC:9C:43:A6:9F:24:FA:1C:52"]
+  }
+}]
